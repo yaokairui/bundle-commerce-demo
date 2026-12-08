@@ -1,0 +1,33 @@
+from app.models.entities import (
+    AdminUser,
+    AppLock,
+    AppSetting,
+    Campaign,
+    NotificationLog,
+    OAuthState,
+    Order,
+    OrderItem,
+    Package,
+    PackageItem,
+    PaymentLog,
+    Product,
+    SalesRep,
+    WechatUser,
+)
+
+__all__ = [
+    "AdminUser",
+    "AppLock",
+    "AppSetting",
+    "Campaign",
+    "NotificationLog",
+    "OAuthState",
+    "Order",
+    "OrderItem",
+    "Package",
+    "PackageItem",
+    "PaymentLog",
+    "Product",
+    "SalesRep",
+    "WechatUser",
+]

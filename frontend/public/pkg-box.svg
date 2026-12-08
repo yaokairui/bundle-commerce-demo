@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 176" fill="none">
+  <rect width="176" height="176" rx="24" fill="#EFECE6"/>
+  <rect x="32" y="38" width="112" height="100" rx="14" fill="#FAF8F4" stroke="#DFD9CD" stroke-width="2"/>
+  <rect x="72" y="58" width="32" height="32" rx="8" fill="#E02424"/>
+  <text x="88" y="80" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">礼</text>
+  <text x="88" y="118" text-anchor="middle" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#181818" letter-spacing="2">方寸集物</text>
+</svg>

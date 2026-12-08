@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/Geist-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Geist", -apple-system, BlinkMacSystemFont, "PingFang SC",
+      "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background-color: #f5f5f7;
+    color: #181818;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Reicon 规范：图标本体 18px，线条粗细 1.5px，置于 24px × 24px 透明外框内 */
+.reicon-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  background: transparent;
+}
+
+.reicon-frame > svg {
+  width: 18px;
+  height: 18px;
+}
+
+.reicon-frame > svg * {
+  stroke-width: 1.5;
+}
+
+/* 桌面端管理后台：遵循 DESIGN.md 极简留白与无杂乱边框 */
+.admin-shell .ant-card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: none;
+  background: #ffffff;
+}
+
+.admin-shell .ant-card-head {
+  border-bottom: 1px solid #f0f0f2;
+  padding: 20px 24px;
+  min-height: 64px;
+}
+
+.admin-shell .ant-card-head-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #181818;
+}
+
+.admin-shell .ant-card-body {
+  padding: 24px;
+}
+
+.admin-shell .ant-table-wrapper .ant-table-thead > tr > th {
+  background: #f8f8fa;
+  color: #6a6a6a;
+  font-size: 13px;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f0f2;
+  padding: 14px 16px;
+}
+
+.admin-shell .ant-table-wrapper .ant-table-thead > tr > th::before {
+  display: none !important;
+}
+
+.admin-shell .ant-table-wrapper .ant-table-tbody > tr > td {
+  padding: 16px;
+  border-bottom: 1px solid #f4f4f6;
+  color: #181818;
+  vertical-align: middle;
+}
+
+.admin-shell .ant-table-wrapper .ant-table-tbody > tr:hover > td {
+  background: #fafafa;
+}
+
+/* 按意图显示表格行内次要操作 */
+@media (min-width: 768px) {
+  .admin-shell .row-secondary-action {
+    opacity: 0.45;
+    transition: opacity 0.15s ease;
+  }
+  .admin-shell .ant-table-tbody > tr:hover .row-secondary-action,
+  .admin-shell .row-secondary-action:focus-within {
+    opacity: 1;
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" fill="none">
+  <rect width="800" height="440" fill="#EFECE6"/>
+  <!-- 极简桌面地平线 -->
+  <rect y="330" width="800" height="110" fill="#E5E0D6"/>
+  <!-- 中央礼盒主视觉（无渐变、纯几何留白） -->
+  <rect x="210" y="102" width="380" height="248" rx="16" fill="#FAF8F4" stroke="#DED8CC" stroke-width="2"/>
+  <rect x="210" y="102" width="380" height="58" rx="16" fill="#F2EDE4"/>
+  <!-- 礼盒极简印章 -->
+  <rect x="372" y="164" width="56" height="56" rx="10" fill="#E02424"/>
+  <text x="400" y="199" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="22" font-weight="600" fill="#FFFFFF">方寸</text>
+  <!-- 品牌与主品名（大字重对比） -->
+  <text x="400" y="266" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="30" font-weight="600" fill="#181818" letter-spacing="6">方寸集物</text>
+  <text x="400" y="302" text-anchor="middle" font-family="Geist, PingFang SC, sans-serif" font-size="16" font-weight="400" fill="#6A6A6A" letter-spacing="4">家居选物演示专场</text>
+</svg>

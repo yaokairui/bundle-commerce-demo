@@ -1,0 +1,34 @@
+[project]
+name = "bundle-commerce-demo-backend"
+version = "1.0.0"
+description = "方寸集物 H5 演示商城后端 API"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "aiosqlite>=0.20.0",
+    "aiomysql>=0.2.0",
+    "cryptography>=43.0.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "alembic>=1.14.0",
+    "httpx>=0.27.2",
+    "pyjwt>=2.9.0",
+    "bcrypt>=4.2.0",
+    "apscheduler>=3.10.4",
+    "openpyxl>=3.1.5",
+    "python-multipart>=0.0.12",
+    "redis>=5.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
