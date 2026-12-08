@@ -28,4 +28,4 @@ React · TypeScript · Vite · Tailwind CSS · Ant Design · FastAPI · SQLAlche
 | [仓库履约截图](media/fulfillment.png) | 项目详情履约段落 | 后台查看正装与赠品明细、发货状态和演示运单 |
 | [顾客查单截图](media/order-tracking.png) | 项目详情购买流程段落 | 顾客在订单页查看发货状态与模拟运单信息 |
 
-截图和动图均来自本地运行的方寸集物演示版，品牌、商品、客户和运单均为虚构。
+商城与后台素材来自本地运行的方寸集物演示版。企业微信配图基于群聊参考截图编辑。展示中的品牌、商品、客户和运单均为虚构。
